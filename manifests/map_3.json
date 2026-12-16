@@ -1,0 +1,111 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://cornell-colab.github.io/hist2391/manifests/map_3",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Blank Manifest"
+    ]
+  },
+  "items": [
+    {
+      "id": "https://example.org/247578e0-9d81-44e6-8cc3-aa003e0457bf/canvas/6swnidem6nl-mxqed7ie",
+      "type": "Canvas",
+      "height": 2252,
+      "width": 9685,
+      "label": {
+        "en": [
+          "Untitled canvas"
+        ]
+      },
+      "thumbnail": [
+        {
+          "id": "https://iiif.nypl.org/iiif/3/434777/full/303,/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "height": 70,
+          "width": 303,
+          "service": [
+            {
+              "id": "https://iiif.nypl.org/iiif/3/434777",
+              "type": "ImageService3",
+              "profile": "level2",
+              "width": 9685,
+              "height": 2252,
+              "sizes": [
+                {
+                  "width": 303,
+                  "height": 70
+                },
+                {
+                  "width": 605,
+                  "height": 141
+                },
+                {
+                  "width": 1211,
+                  "height": 282
+                },
+                {
+                  "width": 2421,
+                  "height": 563
+                },
+                {
+                  "width": 4843,
+                  "height": 1126
+                },
+                {
+                  "width": 9685,
+                  "height": 2252
+                }
+              ],
+              "tiles": [
+                {
+                  "width": 512,
+                  "height": 512,
+                  "scaleFactors": [
+                    1,
+                    2,
+                    4,
+                    8,
+                    16,
+                    32
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "https://example.org/247578e0-9d81-44e6-8cc3-aa003e0457bf/canvas/6swnidem6nl-mxqed7ie/annotation-page/71tfsvac42s-mxqed7ie",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://example.org/247578e0-9d81-44e6-8cc3-aa003e0457bf/annotation/girnamcga3u-mxqed7id",
+              "type": "Annotation",
+              "motivation": "painting",
+              "target": "https://example.org/247578e0-9d81-44e6-8cc3-aa003e0457bf/canvas/6swnidem6nl-mxqed7ie",
+              "body": {
+                "id": "https://iiif.nypl.org/iiif/3/434777/full/max/0/default.jpg",
+                "type": "Image",
+                "format": "image/jpeg",
+                "height": 2252,
+                "width": 9685,
+                "service": [
+                  {
+                    "id": "https://iiif.nypl.org/iiif/3/434777",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 9685,
+                    "height": 2252
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
